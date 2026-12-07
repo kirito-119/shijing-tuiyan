@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "assets": [
+    { "file": "teacher_lectern.glb", "yaw": 0 },
+    { "file": "chalk_set.glb", "yaw": 0 },
+    { "file": "desk_chair.glb", "yaw": 0, "version": "craft-1" },
+    { "file": "desk_clutter.glb", "yaw": 0, "version": "craft-1" },
+    { "file": "potted_plant.glb", "yaw": 0, "version": "craft-1" },
+    { "file": "classroom_bookshelf.glb", "yaw": 0, "version": "craft-1" }
+  ]
+}
